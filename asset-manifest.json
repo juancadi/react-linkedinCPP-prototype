@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-linkedinCPP-prototype/static/css/main.63b8656c.css",
+    "main.js": "/react-linkedinCPP-prototype/static/js/main.020e9071.js",
+    "static/js/453.e181f795.chunk.js": "/react-linkedinCPP-prototype/static/js/453.e181f795.chunk.js",
+    "index.html": "/react-linkedinCPP-prototype/index.html",
+    "main.63b8656c.css.map": "/react-linkedinCPP-prototype/static/css/main.63b8656c.css.map",
+    "main.020e9071.js.map": "/react-linkedinCPP-prototype/static/js/main.020e9071.js.map",
+    "453.e181f795.chunk.js.map": "/react-linkedinCPP-prototype/static/js/453.e181f795.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.63b8656c.css",
+    "static/js/main.020e9071.js"
+  ]
+}
